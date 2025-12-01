@@ -1,0 +1,51 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/gpw/tickers"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "results": [
+        {
+          "name": "ING Bank Śląski",
+          "ticker": "INGBSK",
+          "isin": "PLBSK0000017",
+          "tradeCurrency": "PLN",
+          "mic": "XWAR"
+        },
+        {
+          "name": "PKO Bank Polski",
+          "ticker": "PKOBP",
+          "isin": "PLPKO0000016",
+          "tradeCurrency": "PLN",
+          "mic": "XWAR"
+        },
+        {
+          "name": "PGE Polska Grupa Energetyczna",
+          "ticker": "PGE",
+          "isin": "PLPGE0000011",
+          "tradeCurrency": "PLN",
+          "mic": "XWAR"
+        },
+        {
+          "name": "CD Projekt",
+          "ticker": "CDR",
+          "isin": "PLCDR0000010",
+          "tradeCurrency": "PLN",
+          "mic": "XWAR"
+        },
+        {
+          "name": "Allegro.eu",
+          "ticker": "ALE",
+          "isin": "PLALE0000019",
+          "tradeCurrency": "PLN",
+          "mic": "XWAR"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/gpw/orders"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "orderId": 12345,
+      "status": "SUBMITTED",
+      "registrationTime": 1764547200
+    }
+  }
+}

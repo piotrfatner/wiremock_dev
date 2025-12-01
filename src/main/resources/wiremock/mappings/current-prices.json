@@ -1,0 +1,44 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/gpw/prices/current"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "results": [
+        {
+          "isin": "PLBSK0000017",
+          "price": 314.0
+        },
+        {
+          "isin": "PLPKO0000016",
+          "price": 38.5
+        },
+        {
+          "isin": "PLPGE0000011",
+          "price": 12.8
+        },
+        {
+          "isin": "PLCDR0000010",
+          "price": 215.0
+        },
+        {
+          "isin": "PLALE0000019",
+          "price": 48.3
+        },
+        {
+          "isin": "PLLPP0000012",
+          "price": 1100.0
+        },
+        {
+          "isin": "PLKGH0000013",
+          "price": 210.2
+        }
+      ]
+    }
+  }
+}

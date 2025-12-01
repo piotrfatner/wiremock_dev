@@ -1,0 +1,24 @@
+{
+  "scenarioName": "OrderStatusScenario",
+  "requiredScenarioState": "Started",
+  "request": {
+    "method": "GET",
+    "urlPattern": "/gpw/order/.*"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "orderId": 12345,
+      "status": "SUBMITTED",
+      "isin": "PLBSK0000017",
+      "side": "BUY",
+      "tradeCurrency": "PLN",
+      "quantity": 10,
+      "registrationTime": 1764547200
+    }
+  },
+  "newScenarioState": "OrderFilled"
+}
